@@ -1,10 +1,10 @@
 # 1. ¿Cuál es el comando para instalar un módulo de nodo?
 
-El comando para instalar un módulo en **Node.js** es `npm install` seguido del nombre del módulo que deseas instalar. Por ejemplo, si quieres instalar un módulo llamado `moment`, utilizarías el siguiente comando:
+El comando para instalar un módulo en `Node.js` es `npm install` seguido del nombre del módulo que deseas instalar. Por ejemplo, si quieres instalar un módulo llamado `moment`, utilizarías el siguiente comando:
 
 ```npm install moment```
 
-Existen dos comandos `npm install` y _npm i_ y Ambos comandos son equivalentes. npm install es la forma completa, mientras que npm i es una abreviatura. Ambos comandos realizan la misma acción, por lo que podemos usar cualquiera de los dos. Cuando ejecutamos el comando `npm install moment`, npm (Node Package Manager) descarga el paquete `moment` desde el registro oficial de `np`m y lo coloca en una carpeta llamada `node_modules` dentro del proyecto.
+Existen dos comandos `npm install` y `npm i` y Ambos comandos son equivalentes. npm install es la forma completa, mientras que npm i es una abreviatura. Ambos comandos realizan la misma acción, por lo que podemos usar cualquiera de los dos. Cuando ejecutamos el comando `npm install moment`, npm (Node Package Manager) descarga el paquete `moment` desde el registro oficial de `np`m y lo coloca en una carpeta llamada `node_modules` dentro del proyecto.
 El módulo `moment` ahora está disponible para ser utilizado en el proyecto y podemos importarlo ya en el código. 
 
 Al instalar un módulo con `npm install`, npm también agrega automáticamente el nombre del `módulo` y su versión a la sección dependencies del archivo `package.json`. Esto asegura que, si alguien más clona tu proyecto, pueda instalar todas las dependencias necesarias ejecutando simplemente `npm install`, sin tener que saber qué módulos específicos necesita instalar.
